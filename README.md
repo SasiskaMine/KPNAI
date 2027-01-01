@@ -1,6 +1,6 @@
 ## License
 
-This project is licensed under the **KiwiProject Not AI License (KPNAI License)** — a custom, MIT-inspired source-available license exclusively for KiwiProject.
+This project is licensed under the **KiwiProject Not AI License (KPNAI License)** — a source-available license exclusively for KiwiProject.
 
 **What you can do:**
 - View, use, modify, and share the code for personal, non-commercial purposes (with attribution).
